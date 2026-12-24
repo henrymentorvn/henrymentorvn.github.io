@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://nguyendinhtan.com/sitemap.xml
